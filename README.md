@@ -9,7 +9,7 @@
 | 项目 | 简介 | 技术栈 / 状态 |
 | --- | --- | --- |
 | **[潮汐雷达 · Tide Radar](https://github.com/jay-love-max/tide-radar)** | 全球市场异动 → A 股板块传导解读工具：交互式传导图谱、白话分级标签、热度模拟与 3:4 盘前海报导出。 | `HTML` `CSS` `JavaScript` · [在线演示](https://tide-radar-4o6.pages.dev/) |
-| **[Dragon-Seeking-Formula（寻龙诀）](https://github.com/jay-love-max/Dragon-Seeking-Formula)** | A 股首板「1 进 2」连板接力分析工具：量化打分、机器学习胜率预估与板块热度归因。 | `Python` `Docker` |
+| **[dragon-seeking-formula（寻龙诀）](https://github.com/jay-love-max/dragon-seeking-formula)** | A 股首板「1 进 2」连板接力分析工具：量化打分、机器学习胜率预估与板块热度归因。 | `Python` `Docker` |
 
 ## Focus Areas
 
